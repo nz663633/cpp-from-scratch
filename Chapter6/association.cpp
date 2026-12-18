@@ -1,3 +1,5 @@
+// 집합 관계
+
 #include <iostream>
 #include <vector>
 #include <string>
