@@ -73,5 +73,10 @@ int main()
 
     C c;
 
+    cout << "=====" << endl;
+
+    cout << sizeof(Mother) << endl;
+    cout << sizeof(Child) << endl;
+
     return 0;
 }
