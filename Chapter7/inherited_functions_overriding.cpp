@@ -36,6 +36,9 @@ public:
     {
     }
 
+    // 변수 m_i가 Derived 안에서 public으로 적용
+    using Base::m_i;
+
     void print()
     {
         Base::print();
@@ -60,6 +63,9 @@ int main()
     Derived derived(7);
     cout << derived;
     // derived.print();
+
+    derived.m_i;
+    derived.print();
 
     return 0;
 }
